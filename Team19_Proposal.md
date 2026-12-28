@@ -1,7 +1,8 @@
 # Structure-Aware Retrieval-Augmented Question Answering for Complex Documents
 
-**Project Type:** Track B — Demonstration  
-**Team Members:** 付炘浩 付家权 朱荟宇
+Natural Language Processing Course Project · Project Proposal · Track B — Demonstration
+
+**Team members** · Xinhao Fu (付炘浩), Jiaquan Fu (付家权), Huiyu Zhu (朱荟宇)
 
 ## 1. Background & Motivation
 
@@ -58,9 +59,9 @@ The project is expected to deliver the following outcomes:
 
 **Division of Responsibilities:**
 
-- **Member A:** Responsible for PDF parsing, document-structure representation, and the design and implementation of the structure-aware chunking module.
-- **Member B:** Responsible for vector retrieval, the design and implementation of the hierarchical context expansion module, and the associated ablation studies.
-- **Member C:** Responsible for large-language-model-based question answering, automated evaluation, system integration, and demo development.
+- **Xinhao Fu (付炘浩):** Responsible for PDF parsing, document-structure representation, and the design and implementation of the structure-aware chunking module.
+- **Jiaquan Fu (付家权):** Responsible for vector retrieval, the design and implementation of the hierarchical context expansion module, and the associated ablation studies.
+- **Huiyu Zhu (朱荟宇):** Responsible for large-language-model-based question answering, automated evaluation, system integration, and demo development.
 
 All team members will jointly participate in the literature review, analysis of experimental results, report writing, and in-class presentation.
 
